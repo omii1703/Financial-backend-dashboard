@@ -1,0 +1,38 @@
+# Dependencies
+**/node_modules/
+**/package-lock.json
+
+# Builds
+**/dist/
+**/build/
+**/.next/
+**/out/
+**/.cache/
+
+# Environment Variables
+**/.env
+**/.env.*
+**/.env.example
+**/.env.local.example
+
+# Logs
+**/logs/
+**/*.log
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+
+# Testing
+**/coverage/
+
+# IDE & OS
+**/.vscode/
+**/.idea/
+**/.project
+**/.DS_Store
+**/Thumbs.db
+
+# Misc
+**/*.map
+**/tsconfig.tsbuildinfo
+**/typecheck_output.txt

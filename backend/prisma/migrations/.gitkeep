@@ -1,0 +1,8 @@
+# Prisma Migrations
+
+This directory contains auto-generated migration files created by Prisma.
+
+Use the following commands to manage migrations:
+- `npm run prisma:migrate` - Create and apply migrations
+- `prisma migrate deploy` - Apply pending migrations in production
+- `prisma migrate resolve` - Resolve failed migrations

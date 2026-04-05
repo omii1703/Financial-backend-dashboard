@@ -1,0 +1,40 @@
+{
+  "name": "finance-dashboard-ui",
+  "version": "1.0.0",
+  "description": "Financial Dashboard UI - Next.js Frontend",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "nextjs",
+    "react",
+    "typescript",
+    "financial-dashboard"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "next": "^14.0.0",
+    "typescript": "^5.2.2",
+    "@types/node": "^20.4.2",
+    "@types/react": "^18.2.14",
+    "@types/react-dom": "^18.2.6",
+    "axios": "^1.5.0",
+    "zustand": "^4.4.0",
+    "@tanstack/react-query": "^5.0.0",
+    "styled-components": "^6.0.8",
+    "recharts": "^2.10.0",
+    "react-icons": "^4.11.0",
+    "date-fns": "^2.30.0"
+  },
+  "devDependencies": {
+    "@types/styled-components": "^5.1.26"
+  }
+}
